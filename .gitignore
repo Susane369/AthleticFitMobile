@@ -1,3 +1,10 @@
+# Variables de entorno
+.env
+.env.local
+.env.production
+.env.development
+
+# Resto del contenido que ya tienes...
 # OSX
 #
 .DS_Store
